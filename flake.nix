@@ -12,9 +12,9 @@
       url = "path:/etc/secrets";
       flake = false;
     };
-    hyprland.url = "github:hyprwm/Hyprland/v0.55.2";
+    hyprland.url = "github:hyprwm/Hyprland/v0.57.2";
     happ = {
-      url = "github:NonExistPlayer/happ.nix";
+      url = "github:kazuha046/happ-nix/15a1fece783688321fff633c0b4c71db2ba9dcf5";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
   };
