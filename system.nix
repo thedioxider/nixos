@@ -71,6 +71,8 @@
 
   services.xserver.xkb.options = "grp:win_space_toggle,shift:both_shiftlock";
 
+  security.polkit.enable = true;
+
   security.lsm = lib.mkForce [ ];
   virtualisation.docker = {
     enable = true;
