@@ -5,8 +5,6 @@
       brightnessctl
       gcc
       jq
-      wget
-      curl
       ffmpeg
       zip
       unzip
@@ -27,6 +25,22 @@
       pulsemixer
       podman-tui
       podman-compose
+
+      # networking
+      wget
+      curl
+      iputils
+      bind
+      inetutils
+      whois
+      mtr
+      tcpdump
+      dig
+      nmap
+      termshark
+      speedtest-cli
+      bandwhich
+      openssl
     ])
     ++ (with pkgs.unstable; [
       helix
