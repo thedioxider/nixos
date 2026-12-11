@@ -25,6 +25,7 @@
       pulsemixer
       podman-tui
       podman-compose
+      bubblewrap
 
       # networking
       wget
