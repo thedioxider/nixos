@@ -165,10 +165,18 @@ in
       7667
       8090
       8082
+
+      # Minecraft
+      37373
+      37370
     ];
     allowedTCPPorts = [
       111
       2049
+
+      # Minecraft
+      37373
+      37370
     ];
     extraCommands = ''
       iptables -A INPUT -p udp -s 224.0.0.0/4 -j ACCEPT
