@@ -17,7 +17,6 @@
     less.enable = true;
     neovim = {
       enable = true;
-      package = pkgs.unstable.neovim-unwrapped;
     };
     nix-index.enable = true;
     nix-ld.enable = true;
